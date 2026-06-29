@@ -1,0 +1,12 @@
+# Cấu hình DogelandBridgeAgent
+# web-url: địa chỉ API web. PHẢI dùng https + domain — web bật SSL nên http bị 301 redirect
+# mà HttpClient không tự follow (đồng bộ sẽ hỏng). Cert cấp cho domain nên KHÔNG dùng IP.
+web-url: "https://dogeland.vn/api/v1"
+# token: phải khớp BRIDGE_TOKEN trong apps/api/.env của web
+token: "CHANGE_ME"
+# server-name: tên server NÀY, PHẢI khớp đúng tên trong velocity.toml của proxy
+#   (vd: boxmine, skyblock, towny, dogeheim). Dùng để chỉ nhận lệnh shop dành cho server này.
+#   Để trống = chỉ nhận lệnh moderation (ban/kick mọi server), KHÔNG nhận lệnh shop.
+server-name: "CHANGE_ME"
+# poll-seconds: chu kỳ hỏi web có lệnh mới không
+poll-seconds: 3

@@ -1,0 +1,6 @@
+name: DogelandBridgeAgent
+version: 1.0.6
+main: vn.dogeland.bridgeagent.BridgeAgent
+api-version: '1.20'
+author: Dogeland
+description: Nhận lệnh moderation + lệnh shop (theo server) từ web và chạy trên console.
